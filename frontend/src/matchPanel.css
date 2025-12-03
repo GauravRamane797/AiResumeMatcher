@@ -1,0 +1,127 @@
+.match-panel {
+  padding: 15px;
+  padding-top: 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(16px);
+  background: rgba(0, 0, 0, 0.08);
+  /* border: 1px solid rgba(255,255,255,0.15); */
+  box-shadow: 0 0 35px rgba(0,0,0,0.4);
+  color: white;
+}
+
+.placeholder {
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* CONTACT CARD */
+/* .contact-card {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+} */
+
+/* SCORE CIRCLE */
+.score-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(#6b9cff, #b889ff, #ff71d4);
+  box-shadow: 0 0 25px #8a6bff;
+}
+.score {
+  font-size: 38px;
+  font-weight: bold;
+  color: white;
+}
+
+/* SKILLS CARD */
+.skills-card {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.1);
+}
+
+.skill {
+  margin: 4px 0;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.skill.good {
+  background: rgba(0,255,150,0.2);
+}
+
+.skill.bad {
+  background: rgba(181, 2, 59, 0.2);
+}
+
+
+/* ------------------------------ */
+/* ✨ BEAUTIFUL CANDIDATE INFO CARD */
+/* ------------------------------ */
+
+.contact-card {
+  margin-bottom: 22px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 
+    0 0 18px rgba(123, 78, 255, 0.25),
+    inset 0 0 18px rgba(255, 255, 255, 0.05);
+
+  animation: fadeInCard 0.35s ease-out forwards;
+}
+
+.contact-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #d7d8ff;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(145, 120, 255, 0.4);
+}
+
+.contact-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #e8e9ff;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.contact-card p strong {
+  color: #ffe789;
+  font-weight: 600;
+}
+
+/* Glowing dot before each line */
+.contact-card p::before {
+  content: "⬤";
+  color: #e4ad2a;
+  font-size: 8px;
+  margin-right: 6px;
+  text-shadow: 0 0 8px #edaf06;
+}
+
+/* Fade-in animation */
+@keyframes fadeInCard {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

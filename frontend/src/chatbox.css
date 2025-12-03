@@ -1,0 +1,101 @@
+/* ChatBox.css - balloon chat styling */
+
+/* container (used inside .chat-wrapper) */
+.chat-bubble{
+  display:flex;
+  margin: 12px 0;
+  align-items: flex-end;
+  max-width: 100%;
+}
+
+/* bubble wrapper alignment */
+.chat-bubble.user{
+  justify-content: flex-end;
+}
+.chat-bubble.assistant{
+  justify-content: flex-start;
+}
+
+/* actual bubble */
+.bubble{
+  padding: 12px 16px;
+  border-radius: 18px;
+  line-height: 1.35;
+  font-size: 14px;
+  max-width: 76%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+  animation: fadeInUp .28s ease;
+}
+
+/* user bubble (right) */
+.chat-bubble.user .bubble{
+  background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06));
+  color: #e5e9ef;
+  border-radius: 18px 18px 6px 18px;
+  font-weight: 600;
+}
+
+/* assistant bubble (left) */
+.chat-bubble.assistant .bubble{
+  background: linear-gradient(180deg, rgba(88,130,255,0.13), rgba(123,78,255,0.09));
+  color: #f0f6ff;
+  border-radius: 18px 18px 18px 6px;
+}
+
+/* avatar circle - small round icons */
+.chat-avatar{
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow:hidden;
+  margin: 0 8px;
+  flex: 0 0 34px;
+}
+
+/* input row */
+.chat-input-box{
+  display:flex;
+  gap: 10px;
+  align-items:center;
+  margin-bottom : 18px;
+}
+
+.chat-input{
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+  color: #f1f5ff;
+  outline: none;
+  transition: box-shadow .18s;
+}
+.chat-input:focus{
+  box-shadow: 0 6px 20px rgba(122,92,255,0.12);
+}
+
+/* send button (floating neon) */
+.send-btn{
+  width: 54px;
+  height: 46px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00d4ff, #6b63ff);
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 10px 38px rgba(107,99,255,0.18), 0 0 24px rgba(0,212,255,0.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition: transform .12s ease, box-shadow .18s ease;
+}
+.send-btn:active{ transform: translateY(1px); }
+.send-btn:disabled{ opacity: .5; cursor: not-allowed; }
+
+/* small helper animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
